@@ -1,5 +1,7 @@
 # mojo-parquet
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-parquet is a from-scratch [Apache Parquet](https://parquet.apache.org/docs/file-format/) library for [Mojo](https://www.modular.com/mojo) 1.1.
 
 The runtime reads and writes a Parquet file: the footer, row groups, column chunks, and data pages. A code generator turns a JSON Schema document into a Mojo struct. None of this code wraps a C, C++, or Rust Parquet library.
